@@ -7,7 +7,7 @@
 **GitHub:** https://github.com/jobless-fish/hsk-trading-agent
 **Demo video:** https://youtu.be/<id>
 **Mainnet contract (HSK Chain 177):** `0x…` — https://hsk.blockscout.com/address/0x…
-**Testnet contract (HSK Chain 133):** `0x…` — https://testnet-explorer.hsk.xyz/address/0x…
+**Testnet contract (HSK Chain 133):** [`0x2127512D2EDc11FE425Da9914C6f45Abaf81Ad7d`](https://testnet-explorer.hsk.xyz/address/0x2127512D2EDc11FE425Da9914C6f45Abaf81Ad7d) — deploy tx [`0x693372d0225a998301f6c0c15f8f9f60fab5aa4baddbf55915e4d0ddd37644b0`](https://testnet-explorer.hsk.xyz/tx/0x693372d0225a998301f6c0c15f8f9f60fab5aa4baddbf55915e4d0ddd37644b0)
 
 ## Short description
 HSK Guard Agent monitors real HSKSwap pools on HSK Chain mainnet. It prices every opportunity net of executable costs (QuoterV2 fee + impact) and trades only through HSKGuardVault, an on-chain policy contract with trade and daily limits, min-edge and slippage checks, stop-loss, whitelists and a kill switch. Users steer it in Korean or English chat.

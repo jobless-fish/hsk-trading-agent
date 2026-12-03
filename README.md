@@ -76,7 +76,9 @@ Mainnet deploy dry-run: about 2.27M gas. At the current ~500 gwei that is about 
 | Network | HSKGuardVault | Explorer |
 |---|---|---|
 | HSK Chain Mainnet (177) | `TBD — fill after ./scripts/deploy.sh mainnet` | https://hsk.blockscout.com |
-| HSK Chain Testnet (133) | `TBD — fill after ./scripts/deploy.sh testnet` | https://testnet-explorer.hsk.xyz |
+| HSK Chain Testnet (133) | [`0x2127512D2EDc11FE425Da9914C6f45Abaf81Ad7d`](https://testnet-explorer.hsk.xyz/address/0x2127512D2EDc11FE425Da9914C6f45Abaf81Ad7d) | https://testnet-explorer.hsk.xyz |
+
+Testnet deploy tx (CREATE): [`0x693372d0225a998301f6c0c15f8f9f60fab5aa4baddbf55915e4d0ddd37644b0`](https://testnet-explorer.hsk.xyz/tx/0x693372d0225a998301f6c0c15f8f9f60fab5aa4baddbf55915e4d0ddd37644b0). Owner/agent: `0x76930ad2af67Ce6060C8d9F867f4AdC74Decf484`.
 
 ## Run the agent + dashboard
 ```bash
