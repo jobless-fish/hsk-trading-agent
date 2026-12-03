@@ -4,7 +4,7 @@
 **Name:** HSK Guard Agent
 **Tagline (≤ 140 chars):** A conversational AI trading agent for HSKSwap that can only trade through a fail-closed on-chain risk guard on HSK Chain.
 
-**GitHub:** https://github.com/<you>/hsk-trading-agent
+**GitHub:** https://github.com/jobless-fish/hsk-trading-agent
 **Demo video:** https://youtu.be/<id>
 **Mainnet contract (HSK Chain 177):** `0x…` — https://hsk.blockscout.com/address/0x…
 **Testnet contract (HSK Chain 133):** `0x…` — https://testnet-explorer.hsk.xyz/address/0x…
